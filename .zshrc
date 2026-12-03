@@ -53,8 +53,8 @@ export POSTGRES_USER="postgres"
 export NODE_EXTRA_CA_CERTS=~/Documents/zscaler-root.pem
 
 # PIC
-export QSBX_EXTRA_KITS="./sbx/kits/pic-egress"
-alias acq="~/Repos/AGENTIC/agentic-coding-quickstart/acq"
+# export QSBX_EXTRA_KITS="./sbx/kits/pic-egress"
+# alias acq="~/Repos/AGENTIC/agentic-coding-quickstart/acq"
 
 # docker -> podman
 export DOCKER_HOST="unix://$(podman machine inspect --format '{{.ConnectionInfo.PodmanSocket.Path}}')"
